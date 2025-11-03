@@ -1,0 +1,71 @@
+
+ /* styling the navigation bar */
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: black;
+    padding-left: 50px;
+    padding-right: 50px;
+}
+
+.navbar h1{
+    color: white;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.navbar h1 span{
+    color: rgb(0, 195, 255);
+}
+
+.navbar a{
+    text-decoration: none;
+    margin-right: 10px;
+    color: white;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.navbar a:hover{
+    color: rgb(0, 195, 255);
+}
+
+
+
+
+ /* footer styling  */
+ footer{
+    background: rgb(0, 195, 255);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+ }
+
+
+
+
+ 
+
+/* responsiveness for mobile devices (Design for Phone) */
+@media screen and (max-width: 600px){
+    .navbar{
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+
+    .navbar a{
+        font-size: 12px;
+    }
+
+   
+
+ 
+ footer p{
+    font-size: 12px;
+    margin-left: 10px;
+    margin-right: 10px;
+ }
+
+}
